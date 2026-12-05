@@ -1,0 +1,1285 @@
+{
+  "generated": "2026-11-26T13:19:04.418Z",
+  "store": "data/graph.rl (single-file Relate store)",
+  "nodes": [
+    {
+      "id": "4:rl-id:n0",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 3000000,
+        "name": "Ethena",
+        "platform": "Immunefi",
+        "platform_url": "https://immunefi.com/explore"
+      }
+    },
+    {
+      "id": "4:rl-id:n1",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 500000,
+        "name": "Lombard Finance",
+        "platform": "Immunefi",
+        "platform_url": "https://immunefi.com/explore"
+      }
+    },
+    {
+      "id": "4:rl-id:n2",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 500000,
+        "name": "DeXe Protocol",
+        "platform": "Immunefi",
+        "platform_url": "https://immunefi.com/explore"
+      }
+    },
+    {
+      "id": "4:rl-id:n3",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 250000,
+        "name": "SSV Network",
+        "platform": "Immunefi",
+        "platform_url": "https://immunefi.com/explore"
+      }
+    },
+    {
+      "id": "4:rl-id:n4",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 250000,
+        "name": "ENS",
+        "platform": "Immunefi",
+        "platform_url": "https://immunefi.com/explore"
+      }
+    },
+    {
+      "id": "4:rl-id:n5",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 100000,
+        "name": "StackingDAO",
+        "platform": "Immunefi",
+        "platform_url": "https://immunefi.com/explore"
+      }
+    },
+    {
+      "id": "4:rl-id:n6",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 50000,
+        "name": "Cosmos",
+        "platform": "Immunefi",
+        "platform_url": "https://immunefi.com/explore"
+      }
+    },
+    {
+      "id": "4:rl-id:n7",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 30000,
+        "name": "Hedera",
+        "platform": "Immunefi",
+        "platform_url": "https://immunefi.com/explore"
+      }
+    },
+    {
+      "id": "4:rl-id:n8",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 10000000,
+        "name": "Sky",
+        "platform": "Immunefi",
+        "platform_url": "https://immunefi.com/explore"
+      }
+    },
+    {
+      "id": "4:rl-id:n9",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 5000000,
+        "name": "GMX",
+        "platform": "Immunefi",
+        "platform_url": "https://immunefi.com/explore"
+      }
+    },
+    {
+      "id": "4:rl-id:n10",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 5000000,
+        "name": "Spark",
+        "platform": "Immunefi",
+        "platform_url": "https://immunefi.com/explore"
+      }
+    },
+    {
+      "id": "4:rl-id:n11",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 2000000,
+        "name": "Lido",
+        "platform": "Immunefi",
+        "platform_url": "https://immunefi.com/explore"
+      }
+    },
+    {
+      "id": "4:rl-id:n12",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 15500000,
+        "name": "Uniswap",
+        "platform": "Cantina",
+        "platform_url": "https://cantina.xyz/bounties"
+      }
+    },
+    {
+      "id": "4:rl-id:n13",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 10000000,
+        "name": "Reserve Protocol",
+        "platform": "Cantina",
+        "platform_url": "https://cantina.xyz/bounties"
+      }
+    },
+    {
+      "id": "4:rl-id:n14",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 5000000,
+        "name": "Polymarket",
+        "platform": "Cantina",
+        "platform_url": "https://cantina.xyz/bounties"
+      }
+    },
+    {
+      "id": "4:rl-id:n15",
+      "labels": [
+        "Program"
+      ],
+      "props": {
+        "asset_type": "Smart contract",
+        "max_bounty_usd": 2500000,
+        "name": "Morpho",
+        "platform": "Cantina",
+        "platform_url": "https://cantina.xyz/bounties"
+      }
+    },
+    {
+      "id": "4:rl-id:n16",
+      "labels": [
+        "VulnClass"
+      ],
+      "props": {
+        "cwe": "CWE-841",
+        "description": "External call hands control to the callee before caller state is updated, so the callee re-enters and drains funds",
+        "name": "Reentrancy",
+        "severity": "Critical",
+        "swc": "SWC-107"
+      }
+    },
+    {
+      "id": "4:rl-id:n17",
+      "labels": [
+        "VulnClass"
+      ],
+      "props": {
+        "cwe": "CWE-345",
+        "description": "A price the contract trusts, for example a spot AMM price, is moved within one transaction and then used for valuation or liquidation",
+        "name": "Price oracle manipulation",
+        "severity": "Critical",
+        "swc": ""
+      }
+    },
+    {
+      "id": "4:rl-id:n18",
+      "labels": [
+        "VulnClass"
+      ],
+      "props": {
+        "cwe": "CWE-862",
+        "description": "Privileged functions such as withdraw, mint, upgrade or pause lack a caller check, so anyone can call them",
+        "name": "Access control",
+        "severity": "Critical",
+        "swc": "SWC-105"
+      }
+    },
+    {
+      "id": "4:rl-id:n19",
+      "labels": [
+        "VulnClass"
+      ],
+      "props": {
+        "cwe": "CWE-252",
+        "description": "Return value of a low-level call, send or token transfer is ignored, so failures pass silently",
+        "name": "Unchecked external call",
+        "severity": "High",
+        "swc": "SWC-104"
+      }
+    },
+    {
+      "id": "4:rl-id:n20",
+      "labels": [
+        "VulnClass"
+      ],
+      "props": {
+        "cwe": "CWE-191",
+        "description": "Arithmetic wraps past type bounds, creating huge balances or bypassing checks",
+        "name": "Integer overflow / underflow",
+        "severity": "High",
+        "swc": "SWC-101"
+      }
+    },
+    {
+      "id": "4:rl-id:n21",
+      "labels": [
+        "VulnClass"
+      ],
+      "props": {
+        "cwe": "CWE-347",
+        "description": "A signed message such as permit, meta-transaction or vote has no nonce or domain separation, so it can be replayed",
+        "name": "Signature replay",
+        "severity": "High",
+        "swc": "SWC-121"
+      }
+    },
+    {
+      "id": "4:rl-id:n22",
+      "labels": [
+        "VulnClass"
+      ],
+      "props": {
+        "cwe": "CWE-345",
+        "description": "Signatures are not checked, or an ecrecover result is unchecked, letting anyone forge authorization",
+        "name": "Improper signature verification",
+        "severity": "Critical",
+        "swc": "SWC-122"
+      }
+    },
+    {
+      "id": "4:rl-id:n23",
+      "labels": [
+        "VulnClass"
+      ],
+      "props": {
+        "cwe": "CWE-362",
+        "description": "An attacker sees a pending transaction and inserts their own first, for example sandwiching a DEX swap",
+        "name": "Front-running",
+        "severity": "High",
+        "swc": "SWC-114"
+      }
+    },
+    {
+      "id": "4:rl-id:n24",
+      "labels": [
+        "VulnClass"
+      ],
+      "props": {
+        "cwe": "CWE-682",
+        "description": "The code does exactly what it says, and what it says is wrong: bad formula, wrong branch, missing check",
+        "name": "Logic error",
+        "severity": "High",
+        "swc": ""
+      }
+    },
+    {
+      "id": "4:rl-id:n25",
+      "labels": [
+        "VulnClass"
+      ],
+      "props": {
+        "cwe": "CWE-829",
+        "description": "Delegatecall runs another contract code in the caller storage and balance context",
+        "name": "Delegatecall to untrusted callee",
+        "severity": "Critical",
+        "swc": "SWC-112"
+      }
+    },
+    {
+      "id": "4:rl-id:n26",
+      "labels": [
+        "VulnClass"
+      ],
+      "props": {
+        "cwe": "CWE-477",
+        "description": "Auth compares tx.origin, which any intermediary contract can carry along, so it is phishable",
+        "name": "Authorization via tx.origin",
+        "severity": "High",
+        "swc": "SWC-115"
+      }
+    },
+    {
+      "id": "4:rl-id:n27",
+      "labels": [
+        "VulnClass"
+      ],
+      "props": {
+        "cwe": "CWE-330",
+        "description": "Randomness or timing derived from block timestamp or blockhash, which validators can influence",
+        "name": "Weak randomness",
+        "severity": "High",
+        "swc": "SWC-120"
+      }
+    },
+    {
+      "id": "4:rl-id:n28",
+      "labels": [
+        "VulnClass"
+      ],
+      "props": {
+        "cwe": "CWE-400",
+        "description": "Loops over user-growable data or external calls that can fail eventually exceed the block gas limit and brick the function",
+        "name": "Denial of service",
+        "severity": "Medium",
+        "swc": "SWC-128"
+      }
+    },
+    {
+      "id": "4:rl-id:n29",
+      "labels": [
+        "Pattern"
+      ],
+      "props": {
+        "description": "Uncollateralised capital borrowed and repaid in one transaction breaks any assumption that size implies commitment",
+        "kind": "attack pattern",
+        "name": "Flash-loan attack"
+      }
+    },
+    {
+      "id": "4:rl-id:n30",
+      "labels": [
+        "PublicIncident"
+      ],
+      "props": {
+        "approx_loss_usd": 60000000,
+        "description": "Reentrancy drained the DAO fund",
+        "name": "The DAO",
+        "year": 2016
+      }
+    },
+    {
+      "id": "4:rl-id:n31",
+      "labels": [
+        "PublicIncident"
+      ],
+      "props": {
+        "approx_loss_usd": 70000000,
+        "description": "Reentrancy in Vyper compiler affected pools",
+        "name": "Curve Vyper pools",
+        "year": 2023
+      }
+    },
+    {
+      "id": "4:rl-id:n32",
+      "labels": [
+        "PublicIncident"
+      ],
+      "props": {
+        "approx_loss_usd": 1000000,
+        "description": "Flash-loan oracle manipulation, twice in one week",
+        "name": "bZx",
+        "year": 2020
+      }
+    },
+    {
+      "id": "4:rl-id:n33",
+      "labels": [
+        "PublicIncident"
+      ],
+      "props": {
+        "approx_loss_usd": 114000000,
+        "description": "Oracle price manipulation to borrow against inflated collateral",
+        "name": "Mango Markets",
+        "year": 2022
+      }
+    },
+    {
+      "id": "4:rl-id:n34",
+      "labels": [
+        "PublicIncident"
+      ],
+      "props": {
+        "approx_loss_usd": 150000000,
+        "description": "Delegatecall library takeover froze wallets",
+        "name": "Parity multi-sig freeze",
+        "year": 2017
+      }
+    },
+    {
+      "id": "4:rl-id:n35",
+      "labels": [
+        "PublicIncident"
+      ],
+      "props": {
+        "approx_loss_usd": 190000000,
+        "description": "Missing authorization check let anyone mint and withdraw",
+        "name": "Nomad bridge",
+        "year": 2022
+      }
+    },
+    {
+      "id": "4:rl-id:n36",
+      "labels": [
+        "PublicIncident"
+      ],
+      "props": {
+        "approx_loss_usd": 0,
+        "description": "Integer overflow allowed an unbounded token mint",
+        "name": "BEC Token",
+        "year": 2018
+      }
+    },
+    {
+      "id": "4:rl-id:n37",
+      "labels": [
+        "PublicIncident"
+      ],
+      "props": {
+        "approx_loss_usd": 197000000,
+        "description": "Flash-loan plus logic flaw drained the lending protocol",
+        "name": "Euler Finance",
+        "year": 2023
+      }
+    },
+    {
+      "id": "4:rl-id:n38",
+      "labels": [
+        "PublicIncident"
+      ],
+      "props": {
+        "approx_loss_usd": 326000000,
+        "description": "Forged guardian signature minted wrapped ETH",
+        "name": "Wormhole bridge",
+        "year": 2022
+      }
+    },
+    {
+      "id": "4:rl-id:n39",
+      "labels": [
+        "PublicIncident"
+      ],
+      "props": {
+        "approx_loss_usd": 80000000,
+        "description": "Logic error over-distributed COMP rewards",
+        "name": "Compound",
+        "year": 2021
+      }
+    },
+    {
+      "id": "4:rl-id:n40",
+      "labels": [
+        "PublicIncident"
+      ],
+      "props": {
+        "approx_loss_usd": 130000000,
+        "description": "Flash-loan attack on the lending markets",
+        "name": "Cream Finance",
+        "year": 2021
+      }
+    },
+    {
+      "id": "4:rl-id:n41",
+      "labels": [
+        "Finding"
+      ],
+      "props": {
+        "demo": true,
+        "id": "F-DEMO-01",
+        "keywords": [
+          "withdraw",
+          "reentrancy",
+          "callback",
+          "vault",
+          "balance"
+        ],
+        "note": "Synthetic demo finding, not a real report",
+        "status": "demo",
+        "title": "Reentrancy in vault withdraw allows a second withdrawal before balance update"
+      }
+    },
+    {
+      "id": "4:rl-id:n42",
+      "labels": [
+        "Finding"
+      ],
+      "props": {
+        "demo": true,
+        "id": "F-DEMO-02",
+        "keywords": [
+          "withdraw",
+          "reentrancy",
+          "callback",
+          "borrow",
+          "token"
+        ],
+        "note": "Synthetic demo finding, not a real report",
+        "status": "demo",
+        "title": "Reentrancy in vault withdraw via callback during token transfer"
+      }
+    },
+    {
+      "id": "4:rl-id:n43",
+      "labels": [
+        "Finding"
+      ],
+      "props": {
+        "demo": true,
+        "id": "F-DEMO-03",
+        "keywords": [
+          "oracle",
+          "price",
+          "amm",
+          "spot",
+          "liquidation"
+        ],
+        "note": "Synthetic demo finding, not a real report",
+        "status": "demo",
+        "title": "Spot AMM price used for liquidation lets an attacker move the price first"
+      }
+    },
+    {
+      "id": "4:rl-id:n44",
+      "labels": [
+        "Finding"
+      ],
+      "props": {
+        "demo": true,
+        "id": "F-DEMO-04",
+        "keywords": [
+          "oracle",
+          "price",
+          "keeper",
+          "staleness",
+          "chainlink"
+        ],
+        "note": "Synthetic demo finding, not a real report",
+        "status": "demo",
+        "title": "Keeper-reported price accepted without staleness check"
+      }
+    },
+    {
+      "id": "4:rl-id:n45",
+      "labels": [
+        "Finding"
+      ],
+      "props": {
+        "demo": true,
+        "id": "F-DEMO-05",
+        "keywords": [
+          "admin",
+          "mint",
+          "role",
+          "onlyowner",
+          "upgrade"
+        ],
+        "note": "Synthetic demo finding, not a real report",
+        "status": "demo",
+        "title": "Admin mint function missing role check"
+      }
+    },
+    {
+      "id": "4:rl-id:n46",
+      "labels": [
+        "Finding"
+      ],
+      "props": {
+        "demo": true,
+        "id": "F-DEMO-06",
+        "keywords": [
+          "permit",
+          "signature",
+          "nonce",
+          "replay",
+          "eip-2612"
+        ],
+        "note": "Synthetic demo finding, not a real report",
+        "status": "demo",
+        "title": "Permit signature can be replayed across chains, no domain separator"
+      }
+    },
+    {
+      "id": "4:rl-id:n47",
+      "labels": [
+        "Finding"
+      ],
+      "props": {
+        "demo": true,
+        "id": "F-DEMO-07",
+        "keywords": [
+          "owner",
+          "registrar",
+          "subdomain",
+          "controller",
+          "name"
+        ],
+        "note": "Synthetic demo finding, not a real report",
+        "status": "demo",
+        "title": "Subdomain registrar lets anyone overwrite an existing name"
+      }
+    },
+    {
+      "id": "4:rl-id:n48",
+      "labels": [
+        "Finding"
+      ],
+      "props": {
+        "demo": true,
+        "id": "F-DEMO-08",
+        "keywords": [
+          "market",
+          "resolution",
+          "payout",
+          "settlement",
+          "accounting"
+        ],
+        "note": "Synthetic demo finding, not a real report",
+        "status": "demo",
+        "title": "Market settlement pays out on a stale resolution value"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "4:rl-id:n0",
+      "to": "4:rl-id:n21",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n0",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n0",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n0",
+      "to": "4:rl-id:n17",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n1",
+      "to": "4:rl-id:n16",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n1",
+      "to": "4:rl-id:n21",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n1",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n1",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n2",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n2",
+      "to": "4:rl-id:n16",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n2",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n3",
+      "to": "4:rl-id:n28",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n3",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n3",
+      "to": "4:rl-id:n21",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n3",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n4",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n4",
+      "to": "4:rl-id:n21",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n4",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n5",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n5",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n5",
+      "to": "4:rl-id:n17",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n5",
+      "to": "4:rl-id:n16",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n6",
+      "to": "4:rl-id:n27",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n6",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n6",
+      "to": "4:rl-id:n28",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n6",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n7",
+      "to": "4:rl-id:n28",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n7",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n7",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n8",
+      "to": "4:rl-id:n21",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n8",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n8",
+      "to": "4:rl-id:n16",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n8",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n8",
+      "to": "4:rl-id:n17",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n9",
+      "to": "4:rl-id:n23",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n9",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n9",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n9",
+      "to": "4:rl-id:n17",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n10",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n10",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n10",
+      "to": "4:rl-id:n16",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n10",
+      "to": "4:rl-id:n17",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n11",
+      "to": "4:rl-id:n16",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n11",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n11",
+      "to": "4:rl-id:n21",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n11",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n12",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n12",
+      "to": "4:rl-id:n16",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n12",
+      "to": "4:rl-id:n23",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n12",
+      "to": "4:rl-id:n17",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n13",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n13",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n13",
+      "to": "4:rl-id:n17",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n14",
+      "to": "4:rl-id:n23",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n14",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n14",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n14",
+      "to": "4:rl-id:n17",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n15",
+      "to": "4:rl-id:n24",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n15",
+      "to": "4:rl-id:n18",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n15",
+      "to": "4:rl-id:n17",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n15",
+      "to": "4:rl-id:n16",
+      "type": "SCOPE_INCLUDES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n16",
+      "to": "4:rl-id:n31",
+      "type": "EXEMPLIFIED_BY",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n16",
+      "to": "4:rl-id:n30",
+      "type": "EXEMPLIFIED_BY",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n16",
+      "to": "4:rl-id:n19",
+      "type": "OFTEN_WITH",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n17",
+      "to": "4:rl-id:n33",
+      "type": "EXEMPLIFIED_BY",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n17",
+      "to": "4:rl-id:n32",
+      "type": "EXEMPLIFIED_BY",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n17",
+      "to": "4:rl-id:n24",
+      "type": "OFTEN_WITH",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n18",
+      "to": "4:rl-id:n35",
+      "type": "EXEMPLIFIED_BY",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n18",
+      "to": "4:rl-id:n34",
+      "type": "EXEMPLIFIED_BY",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n18",
+      "to": "4:rl-id:n25",
+      "type": "OFTEN_WITH",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n20",
+      "to": "4:rl-id:n36",
+      "type": "EXEMPLIFIED_BY",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n21",
+      "to": "4:rl-id:n22",
+      "type": "OFTEN_WITH",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n22",
+      "to": "4:rl-id:n38",
+      "type": "EXEMPLIFIED_BY",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n24",
+      "to": "4:rl-id:n39",
+      "type": "EXEMPLIFIED_BY",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n24",
+      "to": "4:rl-id:n37",
+      "type": "EXEMPLIFIED_BY",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n24",
+      "to": "4:rl-id:n20",
+      "type": "OFTEN_WITH",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n29",
+      "to": "4:rl-id:n23",
+      "type": "ENABLES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n29",
+      "to": "4:rl-id:n20",
+      "type": "ENABLES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n29",
+      "to": "4:rl-id:n17",
+      "type": "ENABLES",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n29",
+      "to": "4:rl-id:n32",
+      "type": "EXEMPLIFIED_BY",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n29",
+      "to": "4:rl-id:n40",
+      "type": "EXEMPLIFIED_BY",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n29",
+      "to": "4:rl-id:n37",
+      "type": "EXEMPLIFIED_BY",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n41",
+      "to": "4:rl-id:n15",
+      "type": "TARGETS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n41",
+      "to": "4:rl-id:n16",
+      "type": "OF_CLASS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n41",
+      "to": "4:rl-id:n42",
+      "type": "SIMILAR_TO",
+      "props": {
+        "reason": "Same program, same class, 3 shared keywords: withdraw, reentrancy, callback",
+        "score": 0.8
+      }
+    },
+    {
+      "from": "4:rl-id:n42",
+      "to": "4:rl-id:n15",
+      "type": "TARGETS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n42",
+      "to": "4:rl-id:n16",
+      "type": "OF_CLASS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n43",
+      "to": "4:rl-id:n8",
+      "type": "TARGETS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n43",
+      "to": "4:rl-id:n17",
+      "type": "OF_CLASS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n44",
+      "to": "4:rl-id:n9",
+      "type": "TARGETS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n44",
+      "to": "4:rl-id:n17",
+      "type": "OF_CLASS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n45",
+      "to": "4:rl-id:n13",
+      "type": "TARGETS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n45",
+      "to": "4:rl-id:n18",
+      "type": "OF_CLASS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n46",
+      "to": "4:rl-id:n11",
+      "type": "TARGETS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n46",
+      "to": "4:rl-id:n21",
+      "type": "OF_CLASS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n47",
+      "to": "4:rl-id:n4",
+      "type": "TARGETS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n47",
+      "to": "4:rl-id:n18",
+      "type": "OF_CLASS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n48",
+      "to": "4:rl-id:n14",
+      "type": "TARGETS",
+      "props": {}
+    },
+    {
+      "from": "4:rl-id:n48",
+      "to": "4:rl-id:n24",
+      "type": "OF_CLASS",
+      "props": {}
+    }
+  ]
+}

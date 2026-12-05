@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HuntGraph — bug-bounty knowledge graph on Relate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>HuntGraph</h1>
+  <p class="sub">A knowledge graph for bug-bounty hunters, powered by <strong>Relate</strong> — the embedded Cypher graph database. No server, no signup: the whole graph lives in one file, <code>data/graph.rl</code>.</p>
+  <div id="stats" class="stats">Loading store stats…</div>
+  <div id="mode" class="mode"></div>
+</header>
+
+<nav class="tabs">
+  <button data-tab="exposure" class="active">1 · Exposure</button>
+  <button data-tab="radar">2 · Duplicate radar</button>
+  <button data-tab="path">3 · Attack path</button>
+</nav>
+
+<section id="tab-exposure" class="tab active">
+  <h2>Which programs are exposed to a vulnerability class?</h2>
+  <p>Pick a class. HuntGraph traverses <code>Program —SCOPE_INCLUDES→ VulnClass</code> in Cypher and ranks programs by max bounty.</p>
+  <label>Vulnerability class
+    <select id="exposure-class"></select>
+  </label>
+  <button id="exposure-run">Run query</button>
+  <pre id="exposure-cypher" class="cypher"></pre>
+  <div id="exposure-result"></div>
+</section>
+
+<section id="tab-radar" class="tab">
+  <h2>Duplicate radar — check before you file</h2>
+  <p>Bounties pay the <em>first</em> valid report. Paste a draft finding: HuntGraph compares its keywords against stored findings of the same class and scores the overlap (Jaccard).</p>
+  <div class="form-row">
+    <label>Program <select id="radar-program"></select></label>
+    <label>Class <select id="radar-class"></select></label>
+    <label>Keywords (comma separated)
+      <input id="radar-keywords" value="withdraw, reentrancy, callback, vault" size="40">
+    </label>
+  </div>
+  <button id="radar-run">Check for duplicates</button>
+  <pre id="radar-cypher" class="cypher"></pre>
+  <div id="radar-result"></div>
+</section>
+
+<section id="tab-path" class="tab">
+  <h2>Attack path — how do two vulnerability classes connect?</h2>
+  <p>Chains <code>ENABLES</code> / <code>OFTEN_WITH</code> edges between classes and patterns — for example, oracle manipulation and front-running both hang off the flash-loan pattern.</p>
+  <div class="form-row">
+    <label>From <select id="path-from"></select></label>
+    <label>To <select id="path-to"></select></label>
+  </div>
+  <button id="path-run">Find path</button>
+  <pre id="path-cypher" class="cypher"></pre>
+  <div id="path-result"></div>
+</section>
+
+<section class="graph-panel">
+  <h2>Graph</h2>
+  <p class="hint">Nodes and edges behind the current result.</p>
+  <svg id="graph" viewBox="0 0 760 420" width="100%" height="420" role="img" aria-label="result graph"></svg>
+</section>
+
+<footer>
+  <p><strong>Data:</strong> public program boards (Immunefi, Cantina), SWC Registry / CWE, OWASP Smart Contract Top 10, famous public incidents. The 8 stored findings are <strong>synthetic demo data</strong> — not real reports. See <code>data/seed.cypher</code> for sources.</p>
+  <p><strong>Store:</strong> single-file Relate store <code>data/graph.rl</code>. Run locally with <code>npm start</code> (serves this UI + a JSON API backed by the live store), or open this page statically: Relate runs in your browser via WebAssembly and builds the graph live from <code>data/seed.cypher</code> — no server, no signup. If WebAssembly cannot load, the page falls back to <code>data/export.json</code>.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

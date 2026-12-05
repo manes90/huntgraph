@@ -1,0 +1,22 @@
+{
+  "name": "relate-neo4j-2026",
+  "version": "1.0.0",
+  "description": "HuntGraph — bug-bounty knowledge graph on Relate (Neo4j hackathon)",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "node scripts/test.mjs",
+    "seed": "node scripts/seed.mjs --fresh",
+    "start": "node bin/huntgraph.mjs serve"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@relate/relate": "^1.3.0",
+    "@relate/relate-wasm": "^1.3.0"
+  },
+  "type": "module"
+}
