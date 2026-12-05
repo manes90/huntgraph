@@ -69,7 +69,7 @@ Prerequisites: Node.js 18+ and the `relate` CLI
 (`curl -sSfL https://relatedb.ai/install.sh | bash`).
 
 ```bash
-git clone <this repo>
+git clone https://github.com/manes90/huntgraph.git
 cd huntgraph
 npm install
 
@@ -106,8 +106,7 @@ no private findings, reports, or credentials are in this repo.
 
 ## Demo
 
-- Live demo (GitHub Pages, WASM mode): `<owner>.github.io/<repo>/`
-  — set after the repo is created.
+- Live demo (GitHub Pages, WASM mode): https://manes90.github.io/huntgraph/
 - Screenshots: `screenshots/` (exposure, duplicate radar, attack path, in
   live-server and WASM modes).
 
